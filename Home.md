@@ -15,7 +15,7 @@ This WooCommerce extension uses the Sendy Fulfilment API  to allow you to automa
 ## Installation
 ### Minimum requirements
 - Wordpress vx.x
-- Woocommerce vx.x
+- Woo-commerce vx.x
 
 ### Other prerequisites:
 You need to have a Sendy Fulfilment account. If you don’t have one, you can sign-up [here](https://fulfillment.sendyit.com/auth/sign-up)
@@ -47,15 +47,15 @@ Once you’ve installed the plugin, open the Sendy Fulfilment app to ensure the 
 
 ## Development
 
-### Changelog
+### Change-log
 **2.0.0 (2022-08-26)**
-- Sync your products from your woocommerce store to the Sendy Fulfillment app, also adds ***sendy_product_id*** to your product metadata
+- Sync your products from your woo-commerce store to the Sendy Fulfillment app, also adds ***sendy_product_id*** to your product metadata
 - Create a Fulfilment request on checkout
 - Add a delivery tracking button to the order confirmation page
 
-### 
+### Contributors & licenses
 * Contributors: Evanson, Lewis , Dervine
-* Tags: WooCommerce, ECommerce, Consignment, Delivery, Sendy , Fulfillment
+* Tags: WooCommerce, E-Commerce, Consignment, Delivery, Sendy , Fulfillment
 * Requires at least: 5.7
 * Tested up to: 6.0
 * Stable tag: 5.3
