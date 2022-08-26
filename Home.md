@@ -14,8 +14,8 @@ This WooCommerce extension uses the Sendy Fulfilment API  to allow you to automa
 
 ## Installation
 ### Minimum requirements
-- Wordpress vx.x
-- Woo-commerce vx.x
+* Wordpress 5.8.3
+* Woocommerce 6.1.0
 
 ### Other prerequisites:
 You need to have a Sendy Fulfilment account. If you don’t have one, you can sign-up [here](https://fulfillment.sendyit.com/auth/sign-up)
