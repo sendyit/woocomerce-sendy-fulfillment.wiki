@@ -18,9 +18,10 @@ This WooCommerce extension uses the Sendy Fulfilment API  to allow you to automa
 * Woocommerce 6.1.0
 
 ### Other prerequisites:
-You need to have a Sendy Fulfilment account. If you don’t have one, you can sign-up [here](https://fulfillment.sendyit.com/auth/sign-up)
-A Sendy Fulfilment API key. The API key is a unique identifier for your business, you can get one by sending an email to merchantapi@sendyit.com
-Once you’ve installed the plugin, open the Sendy Fulfilment app to ensure the  products are synced and then consign your items to the Sendy fulfilment centres
+* You need to have a Sendy Fulfilment account. 
+* If you don’t have one, you can sign-up [here](https://fulfillment.sendyit.com/auth/sign-up)
+* A Sendy Fulfilment API key. The API key is a unique identifier for your business, you can get one by sending an email to merchantapi@sendyit.com
+* Once you’ve installed the plugin, open the Sendy Fulfilment app to ensure the  products are synced and then consign your items to the Sendy fulfilment centres
 
 ## Automatic Installation _(Work in progress, currently not available)_
 - Search for “Sendy Fulfillment WooCommerce” from your Wordpress dashboard  under Plugins > Add new
@@ -28,7 +29,7 @@ Once you’ve installed the plugin, open the Sendy Fulfilment app to ensure the 
 
 ## Manual Installation 
 ### (option 1)via the Wordpress interface
-- Download the plugin zip file to your computer from here
+- Download the plugin zip file to your computer from here [Download ZIP](https://github.com/sendyit/woocomerce-sendy-fulfillment/archive/refs/heads/master.zip). 
 - Go to the WordPress admin panel menu Plugins > Add New
 - Choose upload
 - Upload the plugin zip file, the plugin will now be installed
